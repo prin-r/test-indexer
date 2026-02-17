@@ -1,0 +1,20 @@
+{
+  "name": "clmm-indexer",
+  "version": "1.0.0",
+  "description": "REST API to index and query Raydium CLMM protocol data",
+  "type": "module",
+  "scripts": {
+    "dev": "npx supabase functions serve",
+    "deploy": "npx supabase functions deploy",
+    "db:reset": "npx supabase db reset",
+    "db:push": "npx supabase db push"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "supabase": "^1.200.0",
+    "typescript": "^5.5.0"
+  }
+}
